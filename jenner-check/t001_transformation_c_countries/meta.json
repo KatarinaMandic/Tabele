@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_transformation_c_countries",
+  "source_file": "Radionica1/PR1 Personalizovani/transformation.sas",
+  "source_blob_sha": "36cce42551fb449cfdaa226ec1929cc8df02a6ac",
+  "source_commit": "7eb34846e5bee9a865c4e994dd46f62c5170d10a",
+  "notes": "PROC SQL join of employees to countries starting with C, then PROC FREQ; script unchanged, work.employees/work.countries supplied as small inline sample tables in autoexec.sas in place of the xlsx imports."
+}

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-01T10:36:59.406762Z",
+  "_captured_run_id": "r_436619a39e954066bf80d884126fb42d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table WORK.EMPLOYEES_FROM_C_COUNTRIES created, with 9 rows and 3 columns.",
+    "NOTE: Output dataset WORK.NUMBER_OF_EMP_FROM_C_COUNTRIES has 5 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
